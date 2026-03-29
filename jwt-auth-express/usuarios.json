@@ -1,0 +1,7 @@
+[
+  {
+    "email": "demo@mail.com",
+    "passwordHash": "$2a$10$xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "role": "user"
+  }
+]
